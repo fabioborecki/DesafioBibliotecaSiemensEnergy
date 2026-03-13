@@ -1,6 +1,6 @@
 # Sistema de Gestão de Biblioteca
 
-Plataforma full-stack para gerenciamento de acervo bibliográfico, desenvolvida com foco em manutenibilidade e padrões sênior de desenvolvimento.
+Plataforma full-stack para gerenciamento de acervo bibliográfico
 
 ## Tecnologias e Infraestrutura
 
